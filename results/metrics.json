@@ -1,0 +1,1258 @@
+{
+  "python": "3.11.16",
+  "conditions": {
+    "dev": {
+      "documents": 45,
+      "extractors": {
+        "regex": {
+          "documents": 45,
+          "fields": {
+            "patient_name": {
+              "tp": 30,
+              "fp": 15,
+              "fn": 15,
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "accuracy": 0.6666666666666666
+            },
+            "provider_name": {
+              "tp": 30,
+              "fp": 15,
+              "fn": 15,
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "accuracy": 0.6666666666666666
+            },
+            "invoice_number": {
+              "tp": 30,
+              "fp": 0,
+              "fn": 15,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "accuracy": 0.6666666666666666
+            },
+            "invoice_date": {
+              "tp": 29,
+              "fp": 1,
+              "fn": 16,
+              "precision": 0.9666666666666667,
+              "recall": 0.6444444444444445,
+              "f1": 0.7733333333333334,
+              "accuracy": 0.6444444444444445
+            },
+            "total_amount": {
+              "tp": 30,
+              "fp": 0,
+              "fn": 15,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "accuracy": 0.6666666666666666
+            },
+            "tax_amount": {
+              "tp": 26,
+              "fp": 0,
+              "fn": 12,
+              "precision": 1.0,
+              "recall": 0.6842105263157895,
+              "f1": 0.8125000000000001,
+              "accuracy": 0.7333333333333333
+            }
+          },
+          "macro": {
+            "precision": 0.8833333333333333,
+            "recall": 0.6658869395711501,
+            "f1": 0.7531944444444445,
+            "accuracy": 0.674074074074074
+          }
+        },
+        "layout": {
+          "documents": 45,
+          "fields": {
+            "patient_name": {
+              "tp": 45,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "provider_name": {
+              "tp": 45,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_number": {
+              "tp": 45,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_date": {
+              "tp": 43,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.9555555555555556,
+              "f1": 0.9772727272727273,
+              "accuracy": 0.9555555555555556
+            },
+            "total_amount": {
+              "tp": 45,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "tax_amount": {
+              "tp": 38,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            }
+          },
+          "macro": {
+            "precision": 1.0,
+            "recall": 0.9925925925925926,
+            "f1": 0.9962121212121212,
+            "accuracy": 0.9925925925925926
+          }
+        },
+        "ml": {
+          "documents": 45,
+          "fields": {
+            "patient_name": {
+              "tp": 45,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "provider_name": {
+              "tp": 45,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_number": {
+              "tp": 45,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_date": {
+              "tp": 43,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.9555555555555556,
+              "f1": 0.9772727272727273,
+              "accuracy": 0.9555555555555556
+            },
+            "total_amount": {
+              "tp": 44,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.9777777777777777,
+              "f1": 0.9887640449438202,
+              "accuracy": 0.9777777777777777
+            },
+            "tax_amount": {
+              "tp": 38,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            }
+          },
+          "macro": {
+            "precision": 1.0,
+            "recall": 0.9888888888888889,
+            "f1": 0.9943394620360912,
+            "accuracy": 0.9888888888888889
+          }
+        }
+      },
+      "path_used": [
+        "ocr"
+      ],
+      "ocr": {
+        "line_cer": 0.00015500271254746957,
+        "reference_characters": 12903,
+        "field_values_read_exactly": 0.9961977186311787,
+        "field_values": 263,
+        "mean_confidence": 0.9911294632567241
+      }
+    },
+    "test_textlayer": {
+      "documents": 60,
+      "extractors": {
+        "regex": {
+          "documents": 60,
+          "fields": {
+            "patient_name": {
+              "tp": 40,
+              "fp": 20,
+              "fn": 20,
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "accuracy": 0.6666666666666666
+            },
+            "provider_name": {
+              "tp": 40,
+              "fp": 20,
+              "fn": 20,
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "accuracy": 0.6666666666666666
+            },
+            "invoice_number": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 20,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "accuracy": 0.6666666666666666
+            },
+            "invoice_date": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 20,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "accuracy": 0.6666666666666666
+            },
+            "total_amount": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 20,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "accuracy": 0.6666666666666666
+            },
+            "tax_amount": {
+              "tp": 34,
+              "fp": 0,
+              "fn": 15,
+              "precision": 1.0,
+              "recall": 0.6938775510204082,
+              "f1": 0.819277108433735,
+              "accuracy": 0.75
+            }
+          },
+          "macro": {
+            "precision": 0.8888888888888888,
+            "recall": 0.671201814058957,
+            "f1": 0.7587684069611781,
+            "accuracy": 0.6805555555555555
+          }
+        },
+        "layout": {
+          "documents": 60,
+          "fields": {
+            "patient_name": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "provider_name": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_number": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_date": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "total_amount": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "tax_amount": {
+              "tp": 49,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            }
+          },
+          "macro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        },
+        "ml": {
+          "documents": 60,
+          "fields": {
+            "patient_name": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "provider_name": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_number": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_date": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "total_amount": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "tax_amount": {
+              "tp": 49,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            }
+          },
+          "macro": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "path_used": [
+        "text_layer"
+      ]
+    },
+    "test_clean": {
+      "documents": 60,
+      "extractors": {
+        "regex": {
+          "documents": 60,
+          "fields": {
+            "patient_name": {
+              "tp": 40,
+              "fp": 20,
+              "fn": 20,
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "accuracy": 0.6666666666666666
+            },
+            "provider_name": {
+              "tp": 40,
+              "fp": 20,
+              "fn": 20,
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "accuracy": 0.6666666666666666
+            },
+            "invoice_number": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 20,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "accuracy": 0.6666666666666666
+            },
+            "invoice_date": {
+              "tp": 37,
+              "fp": 2,
+              "fn": 23,
+              "precision": 0.9487179487179487,
+              "recall": 0.6166666666666667,
+              "f1": 0.7474747474747475,
+              "accuracy": 0.6166666666666667
+            },
+            "total_amount": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 20,
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "accuracy": 0.6666666666666666
+            },
+            "tax_amount": {
+              "tp": 34,
+              "fp": 0,
+              "fn": 15,
+              "precision": 1.0,
+              "recall": 0.6938775510204082,
+              "f1": 0.819277108433735,
+              "accuracy": 0.75
+            }
+          },
+          "macro": {
+            "precision": 0.8803418803418803,
+            "recall": 0.6628684807256235,
+            "f1": 0.7500141982069694,
+            "accuracy": 0.6722222222222222
+          }
+        },
+        "layout": {
+          "documents": 60,
+          "fields": {
+            "patient_name": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "provider_name": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_number": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_date": {
+              "tp": 57,
+              "fp": 0,
+              "fn": 3,
+              "precision": 1.0,
+              "recall": 0.95,
+              "f1": 0.9743589743589743,
+              "accuracy": 0.95
+            },
+            "total_amount": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "tax_amount": {
+              "tp": 49,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            }
+          },
+          "macro": {
+            "precision": 1.0,
+            "recall": 0.9916666666666667,
+            "f1": 0.9957264957264957,
+            "accuracy": 0.9916666666666667
+          }
+        },
+        "ml": {
+          "documents": 60,
+          "fields": {
+            "patient_name": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "provider_name": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_number": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_date": {
+              "tp": 59,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.9833333333333333,
+              "f1": 0.9915966386554621,
+              "accuracy": 0.9833333333333333
+            },
+            "total_amount": {
+              "tp": 60,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "tax_amount": {
+              "tp": 49,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            }
+          },
+          "macro": {
+            "precision": 1.0,
+            "recall": 0.9972222222222222,
+            "f1": 0.9985994397759104,
+            "accuracy": 0.9972222222222222
+          }
+        }
+      },
+      "path_used": [
+        "ocr"
+      ],
+      "ocr": {
+        "line_cer": 0.00023839322963227844,
+        "reference_characters": 16779,
+        "field_values_read_exactly": 1.0,
+        "field_values": 349,
+        "mean_confidence": 0.9911966783130379
+      }
+    },
+    "test_noisy": {
+      "documents": 60,
+      "extractors": {
+        "regex": {
+          "documents": 60,
+          "fields": {
+            "patient_name": {
+              "tp": 28,
+              "fp": 8,
+              "fn": 32,
+              "precision": 0.7777777777777778,
+              "recall": 0.4666666666666667,
+              "f1": 0.5833333333333334,
+              "accuracy": 0.4666666666666667
+            },
+            "provider_name": {
+              "tp": 43,
+              "fp": 11,
+              "fn": 17,
+              "precision": 0.7962962962962963,
+              "recall": 0.7166666666666667,
+              "f1": 0.7543859649122806,
+              "accuracy": 0.7166666666666667
+            },
+            "invoice_number": {
+              "tp": 25,
+              "fp": 0,
+              "fn": 35,
+              "precision": 1.0,
+              "recall": 0.4166666666666667,
+              "f1": 0.5882352941176471,
+              "accuracy": 0.4166666666666667
+            },
+            "invoice_date": {
+              "tp": 26,
+              "fp": 1,
+              "fn": 34,
+              "precision": 0.9629629629629629,
+              "recall": 0.43333333333333335,
+              "f1": 0.5977011494252873,
+              "accuracy": 0.43333333333333335
+            },
+            "total_amount": {
+              "tp": 30,
+              "fp": 3,
+              "fn": 30,
+              "precision": 0.9090909090909091,
+              "recall": 0.5,
+              "f1": 0.6451612903225806,
+              "accuracy": 0.5
+            },
+            "tax_amount": {
+              "tp": 25,
+              "fp": 5,
+              "fn": 24,
+              "precision": 0.8333333333333334,
+              "recall": 0.5102040816326531,
+              "f1": 0.6329113924050633,
+              "accuracy": 0.6
+            }
+          },
+          "macro": {
+            "precision": 0.8799102132435465,
+            "recall": 0.5072562358276643,
+            "f1": 0.6336214040860321,
+            "accuracy": 0.5222222222222223
+          }
+        },
+        "layout": {
+          "documents": 60,
+          "fields": {
+            "patient_name": {
+              "tp": 35,
+              "fp": 1,
+              "fn": 25,
+              "precision": 0.9722222222222222,
+              "recall": 0.5833333333333334,
+              "f1": 0.7291666666666666,
+              "accuracy": 0.5833333333333334
+            },
+            "provider_name": {
+              "tp": 51,
+              "fp": 3,
+              "fn": 9,
+              "precision": 0.9444444444444444,
+              "recall": 0.85,
+              "f1": 0.8947368421052632,
+              "accuracy": 0.85
+            },
+            "invoice_number": {
+              "tp": 33,
+              "fp": 0,
+              "fn": 27,
+              "precision": 1.0,
+              "recall": 0.55,
+              "f1": 0.7096774193548387,
+              "accuracy": 0.55
+            },
+            "invoice_date": {
+              "tp": 33,
+              "fp": 0,
+              "fn": 27,
+              "precision": 1.0,
+              "recall": 0.55,
+              "f1": 0.7096774193548387,
+              "accuracy": 0.55
+            },
+            "total_amount": {
+              "tp": 36,
+              "fp": 3,
+              "fn": 24,
+              "precision": 0.9230769230769231,
+              "recall": 0.6,
+              "f1": 0.7272727272727274,
+              "accuracy": 0.6
+            },
+            "tax_amount": {
+              "tp": 36,
+              "fp": 3,
+              "fn": 13,
+              "precision": 0.9230769230769231,
+              "recall": 0.7346938775510204,
+              "f1": 0.8181818181818182,
+              "accuracy": 0.7833333333333333
+            }
+          },
+          "macro": {
+            "precision": 0.9604700854700855,
+            "recall": 0.6446712018140589,
+            "f1": 0.7647854821560256,
+            "accuracy": 0.6527777777777778
+          }
+        },
+        "ml": {
+          "documents": 60,
+          "fields": {
+            "patient_name": {
+              "tp": 34,
+              "fp": 3,
+              "fn": 26,
+              "precision": 0.918918918918919,
+              "recall": 0.5666666666666667,
+              "f1": 0.7010309278350515,
+              "accuracy": 0.5666666666666667
+            },
+            "provider_name": {
+              "tp": 51,
+              "fp": 2,
+              "fn": 9,
+              "precision": 0.9622641509433962,
+              "recall": 0.85,
+              "f1": 0.9026548672566371,
+              "accuracy": 0.85
+            },
+            "invoice_number": {
+              "tp": 53,
+              "fp": 2,
+              "fn": 7,
+              "precision": 0.9636363636363636,
+              "recall": 0.8833333333333333,
+              "f1": 0.9217391304347826,
+              "accuracy": 0.8833333333333333
+            },
+            "invoice_date": {
+              "tp": 47,
+              "fp": 1,
+              "fn": 13,
+              "precision": 0.9791666666666666,
+              "recall": 0.7833333333333333,
+              "f1": 0.8703703703703703,
+              "accuracy": 0.7833333333333333
+            },
+            "total_amount": {
+              "tp": 46,
+              "fp": 3,
+              "fn": 14,
+              "precision": 0.9387755102040817,
+              "recall": 0.7666666666666667,
+              "f1": 0.8440366972477065,
+              "accuracy": 0.7666666666666667
+            },
+            "tax_amount": {
+              "tp": 32,
+              "fp": 4,
+              "fn": 17,
+              "precision": 0.8888888888888888,
+              "recall": 0.6530612244897959,
+              "f1": 0.7529411764705882,
+              "accuracy": 0.7166666666666667
+            }
+          },
+          "macro": {
+            "precision": 0.9419417498763861,
+            "recall": 0.7505102040816326,
+            "f1": 0.8321288616025226,
+            "accuracy": 0.7611111111111111
+          }
+        }
+      },
+      "path_used": [
+        "ocr"
+      ],
+      "ocr": {
+        "line_cer": 0.07402109780082246,
+        "reference_characters": 16779,
+        "field_values_read_exactly": 0.8424068767908309,
+        "field_values": 349,
+        "mean_confidence": 0.9272685613391232
+      }
+    },
+    "unseen_clean": {
+      "documents": 30,
+      "extractors": {
+        "regex": {
+          "documents": 30,
+          "fields": {
+            "patient_name": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "provider_name": {
+              "tp": 19,
+              "fp": 11,
+              "fn": 11,
+              "precision": 0.6333333333333333,
+              "recall": 0.6333333333333333,
+              "f1": 0.6333333333333333,
+              "accuracy": 0.6333333333333333
+            },
+            "invoice_number": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "invoice_date": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "total_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "tax_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 25,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.16666666666666666
+            }
+          },
+          "macro": {
+            "precision": 0.10555555555555556,
+            "recall": 0.10555555555555556,
+            "f1": 0.10555555555555556,
+            "accuracy": 0.13333333333333333
+          }
+        },
+        "layout": {
+          "documents": 30,
+          "fields": {
+            "patient_name": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "provider_name": {
+              "tp": 22,
+              "fp": 8,
+              "fn": 8,
+              "precision": 0.7333333333333333,
+              "recall": 0.7333333333333333,
+              "f1": 0.7333333333333333,
+              "accuracy": 0.7333333333333333
+            },
+            "invoice_number": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "invoice_date": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "total_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "tax_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 25,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.16666666666666666
+            }
+          },
+          "macro": {
+            "precision": 0.12222222222222222,
+            "recall": 0.12222222222222222,
+            "f1": 0.12222222222222222,
+            "accuracy": 0.15
+          }
+        },
+        "ml": {
+          "documents": 30,
+          "fields": {
+            "patient_name": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "provider_name": {
+              "tp": 0,
+              "fp": 8,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "invoice_number": {
+              "tp": 30,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "accuracy": 1.0
+            },
+            "invoice_date": {
+              "tp": 10,
+              "fp": 0,
+              "fn": 20,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5,
+              "accuracy": 0.3333333333333333
+            },
+            "total_amount": {
+              "tp": 4,
+              "fp": 23,
+              "fn": 26,
+              "precision": 0.14814814814814814,
+              "recall": 0.13333333333333333,
+              "f1": 0.14035087719298248,
+              "accuracy": 0.13333333333333333
+            },
+            "tax_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 25,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.16666666666666666
+            }
+          },
+          "macro": {
+            "precision": 0.35802469135802467,
+            "recall": 0.24444444444444444,
+            "f1": 0.2733918128654971,
+            "accuracy": 0.2722222222222222
+          }
+        }
+      },
+      "path_used": [
+        "ocr"
+      ],
+      "ocr": {
+        "line_cer": 0.0002565747273893522,
+        "reference_characters": 7795,
+        "field_values_read_exactly": 0.9942857142857143,
+        "field_values": 175,
+        "mean_confidence": 0.9906574166320349
+      }
+    },
+    "unseen_noisy": {
+      "documents": 30,
+      "extractors": {
+        "regex": {
+          "documents": 30,
+          "fields": {
+            "patient_name": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "provider_name": {
+              "tp": 20,
+              "fp": 10,
+              "fn": 10,
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666,
+              "accuracy": 0.6666666666666666
+            },
+            "invoice_number": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "invoice_date": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "total_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "tax_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 25,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.16666666666666666
+            }
+          },
+          "macro": {
+            "precision": 0.1111111111111111,
+            "recall": 0.1111111111111111,
+            "f1": 0.1111111111111111,
+            "accuracy": 0.13888888888888887
+          }
+        },
+        "layout": {
+          "documents": 30,
+          "fields": {
+            "patient_name": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "provider_name": {
+              "tp": 27,
+              "fp": 3,
+              "fn": 3,
+              "precision": 0.9,
+              "recall": 0.9,
+              "f1": 0.9,
+              "accuracy": 0.9
+            },
+            "invoice_number": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "invoice_date": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "total_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "tax_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 25,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.16666666666666666
+            }
+          },
+          "macro": {
+            "precision": 0.15,
+            "recall": 0.15,
+            "f1": 0.15,
+            "accuracy": 0.17777777777777778
+          }
+        },
+        "ml": {
+          "documents": 30,
+          "fields": {
+            "patient_name": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 30,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.0
+            },
+            "provider_name": {
+              "tp": 4,
+              "fp": 18,
+              "fn": 26,
+              "precision": 0.18181818181818182,
+              "recall": 0.13333333333333333,
+              "f1": 0.15384615384615383,
+              "accuracy": 0.13333333333333333
+            },
+            "invoice_number": {
+              "tp": 27,
+              "fp": 0,
+              "fn": 3,
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9473684210526316,
+              "accuracy": 0.9
+            },
+            "invoice_date": {
+              "tp": 9,
+              "fp": 0,
+              "fn": 21,
+              "precision": 1.0,
+              "recall": 0.3,
+              "f1": 0.4615384615384615,
+              "accuracy": 0.3
+            },
+            "total_amount": {
+              "tp": 8,
+              "fp": 12,
+              "fn": 22,
+              "precision": 0.4,
+              "recall": 0.26666666666666666,
+              "f1": 0.32,
+              "accuracy": 0.26666666666666666
+            },
+            "tax_amount": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 25,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "accuracy": 0.16666666666666666
+            }
+          },
+          "macro": {
+            "precision": 0.43030303030303024,
+            "recall": 0.26666666666666666,
+            "f1": 0.31379217273954113,
+            "accuracy": 0.29444444444444445
+          }
+        }
+      },
+      "path_used": [
+        "ocr"
+      ],
+      "ocr": {
+        "line_cer": 0.05144323284156511,
+        "reference_characters": 7795,
+        "field_values_read_exactly": 0.8571428571428571,
+        "field_values": 175,
+        "mean_confidence": 0.9441924008988325
+      }
+    }
+  }
+}

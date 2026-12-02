@@ -1,0 +1,205 @@
+train: 240 documents
+dev: 45 documents
+test: 60 documents
+unseen: 30 documents
+training tokens: 10346
+C=0.3: dev macro F1 = 0.9924
+C=1.0: dev macro F1 = 0.9924
+C=3.0: dev macro F1 = 0.9924
+C=10.0: dev macro F1 = 0.9943
+saved model with C=10.0
+evaluated dev
+evaluated test_textlayer
+evaluated test_clean
+evaluated test_noisy
+evaluated unseen_clean
+evaluated unseen_noisy
+### Macro-averaged scores
+
+| Condition | Docs | Extractor | Precision | Recall | F1 | Exact-match accuracy |
+|---|---|---|---|---|---|---|
+| dev | 45 | regex | 0.883 | 0.666 | 0.753 | 0.674 |
+| dev | 45 | layout | 1.000 | 0.993 | 0.996 | 0.993 |
+| dev | 45 | ml | 1.000 | 0.989 | 0.994 | 0.989 |
+| test_textlayer | 60 | regex | 0.889 | 0.671 | 0.759 | 0.681 |
+| test_textlayer | 60 | layout | 1.000 | 1.000 | 1.000 | 1.000 |
+| test_textlayer | 60 | ml | 1.000 | 1.000 | 1.000 | 1.000 |
+| test_clean | 60 | regex | 0.880 | 0.663 | 0.750 | 0.672 |
+| test_clean | 60 | layout | 1.000 | 0.992 | 0.996 | 0.992 |
+| test_clean | 60 | ml | 1.000 | 0.997 | 0.999 | 0.997 |
+| test_noisy | 60 | regex | 0.880 | 0.507 | 0.634 | 0.522 |
+| test_noisy | 60 | layout | 0.960 | 0.645 | 0.765 | 0.653 |
+| test_noisy | 60 | ml | 0.942 | 0.751 | 0.832 | 0.761 |
+| unseen_clean | 30 | regex | 0.106 | 0.106 | 0.106 | 0.133 |
+| unseen_clean | 30 | layout | 0.122 | 0.122 | 0.122 | 0.150 |
+| unseen_clean | 30 | ml | 0.358 | 0.244 | 0.273 | 0.272 |
+| unseen_noisy | 30 | regex | 0.111 | 0.111 | 0.111 | 0.139 |
+| unseen_noisy | 30 | layout | 0.150 | 0.150 | 0.150 | 0.178 |
+| unseen_noisy | 30 | ml | 0.430 | 0.267 | 0.314 | 0.294 |
+
+### OCR quality
+
+| Condition | Line CER | Field values read exactly | Mean OCR confidence |
+|---|---|---|---|
+| dev | 0.0002 | 0.996 | 0.991 |
+| test_clean | 0.0002 | 1.000 | 0.991 |
+| test_noisy | 0.0740 | 0.842 | 0.927 |
+| unseen_clean | 0.0003 | 0.994 | 0.991 |
+| unseen_noisy | 0.0514 | 0.857 | 0.944 |
+
+### Per field: dev (precision / recall / F1 / accuracy)
+
+| Field | regex | layout | ml |
+|---|---|---|---|
+| patient_name | 0.667 / 0.667 / 0.667 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| provider_name | 0.667 / 0.667 / 0.667 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| invoice_number | 1.000 / 0.667 / 0.800 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| invoice_date | 0.967 / 0.644 / 0.773 / 0.644 | 1.000 / 0.956 / 0.977 / 0.956 | 1.000 / 0.956 / 0.977 / 0.956 |
+| total_amount | 1.000 / 0.667 / 0.800 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 0.978 / 0.989 / 0.978 |
+| tax_amount | 1.000 / 0.684 / 0.813 / 0.733 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+
+### Per field: test_textlayer (precision / recall / F1 / accuracy)
+
+| Field | regex | layout | ml |
+|---|---|---|---|
+| patient_name | 0.667 / 0.667 / 0.667 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| provider_name | 0.667 / 0.667 / 0.667 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| invoice_number | 1.000 / 0.667 / 0.800 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| invoice_date | 1.000 / 0.667 / 0.800 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| total_amount | 1.000 / 0.667 / 0.800 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| tax_amount | 1.000 / 0.694 / 0.819 / 0.750 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+
+### Per field: test_clean (precision / recall / F1 / accuracy)
+
+| Field | regex | layout | ml |
+|---|---|---|---|
+| patient_name | 0.667 / 0.667 / 0.667 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| provider_name | 0.667 / 0.667 / 0.667 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| invoice_number | 1.000 / 0.667 / 0.800 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| invoice_date | 0.949 / 0.617 / 0.747 / 0.617 | 1.000 / 0.950 / 0.974 / 0.950 | 1.000 / 0.983 / 0.992 / 0.983 |
+| total_amount | 1.000 / 0.667 / 0.800 / 0.667 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| tax_amount | 1.000 / 0.694 / 0.819 / 0.750 | 1.000 / 1.000 / 1.000 / 1.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+
+### Per field: test_noisy (precision / recall / F1 / accuracy)
+
+| Field | regex | layout | ml |
+|---|---|---|---|
+| patient_name | 0.778 / 0.467 / 0.583 / 0.467 | 0.972 / 0.583 / 0.729 / 0.583 | 0.919 / 0.567 / 0.701 / 0.567 |
+| provider_name | 0.796 / 0.717 / 0.754 / 0.717 | 0.944 / 0.850 / 0.895 / 0.850 | 0.962 / 0.850 / 0.903 / 0.850 |
+| invoice_number | 1.000 / 0.417 / 0.588 / 0.417 | 1.000 / 0.550 / 0.710 / 0.550 | 0.964 / 0.883 / 0.922 / 0.883 |
+| invoice_date | 0.963 / 0.433 / 0.598 / 0.433 | 1.000 / 0.550 / 0.710 / 0.550 | 0.979 / 0.783 / 0.870 / 0.783 |
+| total_amount | 0.909 / 0.500 / 0.645 / 0.500 | 0.923 / 0.600 / 0.727 / 0.600 | 0.939 / 0.767 / 0.844 / 0.767 |
+| tax_amount | 0.833 / 0.510 / 0.633 / 0.600 | 0.923 / 0.735 / 0.818 / 0.783 | 0.889 / 0.653 / 0.753 / 0.717 |
+
+### Per field: unseen_clean (precision / recall / F1 / accuracy)
+
+| Field | regex | layout | ml |
+|---|---|---|---|
+| patient_name | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 |
+| provider_name | 0.633 / 0.633 / 0.633 / 0.633 | 0.733 / 0.733 / 0.733 / 0.733 | 0.000 / 0.000 / 0.000 / 0.000 |
+| invoice_number | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 | 1.000 / 1.000 / 1.000 / 1.000 |
+| invoice_date | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 | 1.000 / 0.333 / 0.500 / 0.333 |
+| total_amount | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 | 0.148 / 0.133 / 0.140 / 0.133 |
+| tax_amount | 0.000 / 0.000 / 0.000 / 0.167 | 0.000 / 0.000 / 0.000 / 0.167 | 0.000 / 0.000 / 0.000 / 0.167 |
+
+### Per field: unseen_noisy (precision / recall / F1 / accuracy)
+
+| Field | regex | layout | ml |
+|---|---|---|---|
+| patient_name | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 |
+| provider_name | 0.667 / 0.667 / 0.667 / 0.667 | 0.900 / 0.900 / 0.900 / 0.900 | 0.182 / 0.133 / 0.154 / 0.133 |
+| invoice_number | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 | 1.000 / 0.900 / 0.947 / 0.900 |
+| invoice_date | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 | 1.000 / 0.300 / 0.462 / 0.300 |
+| total_amount | 0.000 / 0.000 / 0.000 / 0.000 | 0.000 / 0.000 / 0.000 / 0.000 | 0.400 / 0.267 / 0.320 / 0.267 |
+| tax_amount | 0.000 / 0.000 / 0.000 / 0.167 | 0.000 / 0.000 / 0.000 / 0.167 | 0.000 / 0.000 / 0.000 / 0.167 |
+
+# Error analysis
+
+## Failure modes by condition and extractor
+
+| Condition | Extractor | Failure mode | Count |
+|---|---|---|---|
+| test_clean | layout | value read correctly but nothing extracted | 3 |
+| test_clean | ml | value read correctly but nothing extracted | 1 |
+| test_clean | regex | value read correctly but nothing extracted | 76 |
+| test_clean | regex | value read correctly but wrong text picked | 42 |
+| test_noisy | layout | value read correctly but nothing extracted | 75 |
+| test_noisy | layout | OCR misread the value | 48 |
+| test_noisy | layout | value read correctly but wrong text picked | 2 |
+| test_noisy | ml | OCR misread the value | 50 |
+| test_noisy | ml | value read correctly but nothing extracted | 31 |
+| test_noisy | ml | value read correctly but wrong text picked | 5 |
+| test_noisy | regex | value read correctly but nothing extracted | 105 |
+| test_noisy | regex | OCR misread the value | 48 |
+| test_noisy | regex | value read correctly but wrong text picked | 19 |
+| test_textlayer | regex | value read correctly but nothing extracted | 75 |
+| test_textlayer | regex | value read correctly but wrong text picked | 40 |
+| unseen_clean | layout | value read correctly but nothing extracted | 144 |
+| unseen_clean | layout | value read correctly but wrong text picked | 8 |
+| unseen_clean | layout | OCR misread the value | 1 |
+| unseen_clean | ml | value read correctly but nothing extracted | 99 |
+| unseen_clean | ml | value read correctly but wrong text picked | 31 |
+| unseen_clean | ml | OCR misread the value | 1 |
+| unseen_clean | regex | value read correctly but nothing extracted | 144 |
+| unseen_clean | regex | value read correctly but wrong text picked | 11 |
+| unseen_clean | regex | OCR misread the value | 1 |
+| unseen_noisy | layout | value read correctly but nothing extracted | 120 |
+| unseen_noisy | layout | OCR misread the value | 25 |
+| unseen_noisy | layout | value read correctly but wrong text picked | 3 |
+| unseen_noisy | ml | value read correctly but nothing extracted | 74 |
+| unseen_noisy | ml | value read correctly but wrong text picked | 28 |
+| unseen_noisy | ml | OCR misread the value | 25 |
+| unseen_noisy | regex | value read correctly but nothing extracted | 120 |
+| unseen_noisy | regex | OCR misread the value | 25 |
+| unseen_noisy | regex | value read correctly but wrong text picked | 10 |
+
+## Top 8 failure modes
+
+### 1. regex / invoice_number: value read correctly but nothing extracted (125 errors)
+
+Example `test_0002` (test_textlayer, layout claim_form): gold `INV-2022-02577`, predicted `None`.
+
+![example](examples/mode1_test_textlayer_test_0002.png)
+
+### 2. regex / invoice_date: value read correctly but nothing extracted (122 errors)
+
+Example `test_0002` (test_textlayer, layout claim_form): gold `2022-09-11`, predicted `None`.
+
+![example](examples/mode2_test_textlayer_test_0002.png)
+
+### 3. regex / total_amount: value read correctly but nothing extracted (112 errors)
+
+Example `test_0002` (test_textlayer, layout claim_form): gold `3016.76`, predicted `None`.
+
+![example](examples/mode3_test_textlayer_test_0002.png)
+
+### 4. regex / tax_amount: value read correctly but nothing extracted (92 errors)
+
+Example `test_0002` (test_textlayer, layout claim_form): gold `323.22`, predicted `None`.
+
+![example](examples/mode4_test_textlayer_test_0002.png)
+
+### 5. layout / invoice_date: value read correctly but nothing extracted (78 errors)
+
+Example `test_0039` (test_clean, layout classic): gold `2022-04-04`, predicted `None`.
+
+![example](examples/mode5_test_clean_test_0039.png)
+
+### 6. layout / invoice_number: value read correctly but nothing extracted (77 errors)
+
+Example `test_0005` (test_noisy, layout claim_form): gold `CLM008740`, predicted `None`.
+
+![example](examples/mode6_test_noisy_test_0005.png)
+
+### 7. regex / provider_name: value read correctly but wrong text picked (70 errors)
+
+Example `test_0002` (test_textlayer, layout claim_form): gold `Roberts Diagnostics`, predicted `Policy Number`.
+
+![example](examples/mode7_test_textlayer_test_0002.png)
+
+### 8. regex / patient_name: value read correctly but nothing extracted (69 errors)
+
+Example `test_0005` (test_noisy, layout claim_form): gold `David White`, predicted `None`.
+
+![example](examples/mode8_test_noisy_test_0005.png)
+
